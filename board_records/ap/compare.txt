@@ -1,0 +1,3 @@
+compare kodak24: 24 images, 0 differ from paper run
+compare imax18: 18 images, 0 differ from paper run
+compare 1080p: 24 images, 0 differ from paper run

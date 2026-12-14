@@ -1,0 +1,3 @@
+{"core_hz": 150000000, "sig": "cb2840ae", "outpix": 393216, "starve": 0, "cycles": 435781, "h": 512, "w": 768, "tag": "D", "magic": "a55a", "seq": 183, "ovf": 0, "image": "kodim01", "run": 0, "host_s": 1.237, "rgb_same": true, "ok": true}
+{"core_hz": 150000000, "sig": "cb2840ae", "outpix": 393216, "starve": 0, "cycles": 435781, "h": 512, "w": 768, "tag": "D", "magic": "a55a", "seq": 184, "ovf": 0, "image": "kodim01", "run": 1, "host_s": 0.619, "rgb_same": true, "ok": true}
+{"core_hz": 150000000, "sig": "cb2840ae", "outpix": 393216, "starve": 0, "cycles": 435781, "h": 512, "w": 768, "tag": "D", "magic": "a55a", "seq": 185, "ovf": 0, "image": "kodim01", "run": 2, "host_s": 0.618, "rgb_same": true, "ok": true}

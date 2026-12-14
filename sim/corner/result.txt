@@ -1,0 +1,8 @@
+all 0          differing       0 of 1179648 (0.0000%), max |d| 0
+all 255        differing       0 of 1179648 (0.0000%), max |d| 0
+G=255,R=B=0    differing       0 of 1179648 (0.0000%), max |d| 0
+G=0,R=B=255    differing       0 of 1179648 (0.0000%), max |d| 0
+col stripes    differing  588032 of 1179648 (49.8481%), max |d| 140
+row stripes    differing  587136 of 1179648 (49.7721%), max |d| 140
+binary noise   differing    1660 of 1179648 (0.1407%), max |d| 1
+impulses       differing      35 of 1179648 (0.0030%), max |d| 1

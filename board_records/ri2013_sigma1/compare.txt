@@ -1,0 +1,27 @@
+compare kodak24: 24 images, 0 differ from paper run
+compare imax18: 18 images, 0 differ from paper run
+DIFF 1080p/kodim01.rgb
+DIFF 1080p/kodim02.rgb
+DIFF 1080p/kodim03.rgb
+DIFF 1080p/kodim04.rgb
+DIFF 1080p/kodim05.rgb
+DIFF 1080p/kodim06.rgb
+DIFF 1080p/kodim07.rgb
+DIFF 1080p/kodim08.rgb
+DIFF 1080p/kodim09.rgb
+DIFF 1080p/kodim10.rgb
+DIFF 1080p/kodim11.rgb
+DIFF 1080p/kodim12.rgb
+DIFF 1080p/kodim13.rgb
+DIFF 1080p/kodim14.rgb
+DIFF 1080p/kodim15.rgb
+DIFF 1080p/kodim16.rgb
+DIFF 1080p/kodim17.rgb
+DIFF 1080p/kodim18.rgb
+DIFF 1080p/kodim19.rgb
+DIFF 1080p/kodim20.rgb
+DIFF 1080p/kodim21.rgb
+DIFF 1080p/kodim22.rgb
+DIFF 1080p/kodim23.rgb
+DIFF 1080p/kodim24.rgb
+compare 1080p: 24 images, 24 differ from paper run

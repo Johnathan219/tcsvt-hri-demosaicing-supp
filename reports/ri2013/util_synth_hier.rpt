@@ -1,0 +1,272 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Mon Nov  9 14:35:07 2026
+| Host         : build-host running 64-bit Debian GNU/Linux 11 (bullseye)
+| Command      : report_utilization -hierarchical -file util_synth_hier.rpt
+| Design       : GENESYS2_DEMOSAIC_TOP
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------------------------------------------------------+------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|                              Instance                             |                           Module                           | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++-------------------------------------------------------------------+------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| GENESYS2_DEMOSAIC_TOP                                             |                                                      (top) |      52489 |      47962 |     934 | 3593 | 60178 |    218 |     12 |        129 |
+|   (GENESYS2_DEMOSAIC_TOP)                                         |                                                      (top) |         13 |         13 |       0 |    0 |   199 |      0 |      0 |          1 |
+|   u_eth                                                           |                                                   eth_core |       1812 |       1706 |     106 |    0 |  2450 |      1 |      3 |          0 |
+|     (u_eth)                                                       |                                                   eth_core |         71 |         71 |       0 |    0 |    57 |      0 |      0 |          0 |
+|     eth_axis_rx_inst                                              |                                                eth_axis_rx |         45 |         45 |       0 |    0 |    95 |      0 |      0 |          0 |
+|     eth_axis_tx_inst                                              |                                                eth_axis_tx |         50 |         50 |       0 |    0 |    81 |      0 |      0 |          0 |
+|     eth_mac_inst                                                  |                                      eth_mac_1g_rgmii_fifo |        375 |        375 |       0 |    0 |   456 |      1 |      1 |          0 |
+|       eth_mac_1g_rgmii_inst                                       |                                           eth_mac_1g_rgmii |        215 |        215 |       0 |    0 |   212 |      0 |      0 |          0 |
+|         eth_mac_1g_inst                                           |                                                 eth_mac_1g |        181 |        181 |       0 |    0 |   173 |      0 |      0 |          0 |
+|           axis_gmii_rx_inst                                       |                                               axis_gmii_rx |         77 |         77 |       0 |    0 |    98 |      0 |      0 |          0 |
+|             (axis_gmii_rx_inst)                                   |                                               axis_gmii_rx |         44 |         44 |       0 |    0 |    98 |      0 |      0 |          0 |
+|           axis_gmii_tx_inst                                       |                                               axis_gmii_tx |        104 |        104 |       0 |    0 |    75 |      0 |      0 |          0 |
+|             (axis_gmii_tx_inst)                                   |                                               axis_gmii_tx |         71 |         71 |       0 |    0 |    75 |      0 |      0 |          0 |
+|       rx_fifo                                                     |                    axis_async_fifo_adapter__parameterized0 |         82 |         82 |       0 |    0 |   107 |      0 |      1 |          0 |
+|         fifo_inst                                                 |                            axis_async_fifo__parameterized0 |         82 |         82 |       0 |    0 |   107 |      0 |      1 |          0 |
+|       tx_fifo                                                     |                                    axis_async_fifo_adapter |         78 |         78 |       0 |    0 |   137 |      1 |      0 |          0 |
+|         fifo_inst                                                 |                                            axis_async_fifo |         78 |         78 |       0 |    0 |   137 |      1 |      0 |          0 |
+|     udp_complete_inst                                             |                                               udp_complete |       1240 |       1134 |     106 |    0 |  1739 |      0 |      1 |          0 |
+|       udp_inst                                                    |                                                        udp |        431 |        383 |      48 |    0 |   366 |      0 |      1 |          0 |
+|         udp_checksum_gen_inst                                     |                                           udp_checksum_gen |        236 |        188 |      48 |    0 |   149 |      0 |      1 |          0 |
+|           (udp_checksum_gen_inst)                                 |                                           udp_checksum_gen |        192 |        144 |      48 |    0 |   127 |      0 |      0 |          0 |
+|         udp_ip_rx_inst                                            |                                                  udp_ip_rx |         92 |         92 |       0 |    0 |    82 |      0 |      0 |          0 |
+|         udp_ip_tx_inst                                            |                                                  udp_ip_tx |        103 |        103 |       0 |    0 |   135 |      0 |      0 |          0 |
+|       ip_arb_mux_inst                                             |                                                 ip_arb_mux |         20 |         20 |       0 |    0 |    68 |      0 |      0 |          0 |
+|         (ip_arb_mux_inst)                                         |                                                 ip_arb_mux |         16 |         16 |       0 |    0 |    67 |      0 |      0 |          0 |
+|       ip_complete_inst                                            |                                                ip_complete |        789 |        731 |      58 |    0 |  1303 |      0 |      0 |          0 |
+|         ip_inst                                                   |                                                         ip |        415 |        415 |       0 |    0 |   326 |      0 |      0 |          0 |
+|           (ip_inst)                                               |                                                         ip |          4 |          4 |       0 |    0 |    55 |      0 |      0 |          0 |
+|           ip_eth_rx_inst                                          |                                                  ip_eth_rx |        141 |        141 |       0 |    0 |   105 |      0 |      0 |          0 |
+|           ip_eth_tx_inst                                          |                                                  ip_eth_tx |        270 |        270 |       0 |    0 |   166 |      0 |      0 |          0 |
+|         arp_inst                                                  |                                                        arp |        341 |        283 |      58 |    0 |   894 |      0 |      0 |          0 |
+|           (arp_inst)                                              |                                                        arp |         67 |         67 |       0 |    0 |   310 |      0 |      0 |          0 |
+|           arp_cache_inst                                          |                                                  arp_cache |        110 |         52 |      58 |    0 |   140 |      0 |      0 |          0 |
+|           arp_eth_rx_inst                                         |                                                 arp_eth_rx |        104 |        104 |       0 |    0 |   283 |      0 |      0 |          0 |
+|           arp_eth_tx_inst                                         |                                                 arp_eth_tx |         60 |         60 |       0 |    0 |   161 |      0 |      0 |          0 |
+|         eth_arb_mux_inst                                          |                                                eth_arb_mux |         33 |         33 |       0 |    0 |    80 |      0 |      0 |          0 |
+|           (eth_arb_mux_inst)                                      |                                                eth_arb_mux |          6 |          6 |       0 |    0 |    77 |      0 |      0 |          0 |
+|   u_mig                                                           |                                                    mig_ddr |       8462 |       7622 |     820 |   20 |  6016 |      0 |      0 |          0 |
+|     u_mig_ddr_mig                                                 |                                                mig_ddr_mig |       8462 |       7622 |     820 |   20 |  6016 |      0 |      0 |          0 |
+|       temp_mon_enabled.u_tempmon                                  |                            mig_ddrmig_7series_v4_2_tempmon |         39 |         39 |       0 |    0 |   122 |      0 |      0 |          0 |
+|       u_ddr3_infrastructure                                       |                     mig_ddrmig_7series_v4_2_infrastructure |         49 |         49 |       0 |    0 |    78 |      0 |      0 |          0 |
+|       u_memc_ui_top_std                                           |                    mig_ddrmig_7series_v4_2_memc_ui_top_std |       8373 |       7533 |     820 |   20 |  5786 |      0 |      0 |          0 |
+|         u_ui_top                                                  |                             mig_ddrmig_7series_v4_2_ui_top |        769 |        393 |     376 |    0 |   976 |      0 |      0 |          0 |
+|           ui_cmd0                                                 |                             mig_ddrmig_7series_v4_2_ui_cmd |         35 |         35 |       0 |    0 |    64 |      0 |      0 |          0 |
+|           ui_rd_data0                                             |                         mig_ddrmig_7series_v4_2_ui_rd_data |        207 |         31 |     176 |    0 |   291 |      0 |      0 |          0 |
+|           ui_wr_data0                                             |                         mig_ddrmig_7series_v4_2_ui_wr_data |        527 |        327 |     200 |    0 |   621 |      0 |      0 |          0 |
+|         mem_intfc0                                                |                          mig_ddrmig_7series_v4_2_mem_intfc |       7604 |       7140 |     444 |   20 |  4809 |      0 |      0 |          0 |
+|           ddr_phy_top0                                            |                        mig_ddrmig_7series_v4_2_ddr_phy_top |       6903 |       6448 |     436 |   19 |  4243 |      0 |      0 |          0 |
+|             u_ddr_calib_top                                       |                      mig_ddrmig_7series_v4_2_ddr_calib_top |       5419 |       5403 |       0 |   16 |  3570 |      0 |      0 |          0 |
+|               (u_ddr_calib_top)                                   |                      mig_ddrmig_7series_v4_2_ddr_calib_top |         64 |         63 |       0 |    1 |    40 |      0 |      0 |          0 |
+|               ddr_phy_prbs_rdlvl_gen.u_ddr_phy_prbs_rdlvl         |                 mig_ddrmig_7series_v4_2_ddr_phy_prbs_rdlvl |       1024 |       1024 |       0 |    0 |   717 |      0 |      0 |          0 |
+|               ddr_phy_rdlvl_gen.u_ddr_phy_rdlvl                   |                      mig_ddrmig_7series_v4_2_ddr_phy_rdlvl |        602 |        602 |       0 |    0 |   907 |      0 |      0 |          0 |
+|               ddr_phy_tempmon_0                                   |                    mig_ddrmig_7series_v4_2_ddr_phy_tempmon |        261 |        261 |       0 |    0 |   229 |      0 |      0 |          0 |
+|               dqsfind_calib_right.u_ddr_phy_dqs_found_cal         |              mig_ddrmig_7series_v4_2_ddr_phy_dqs_found_cal |        198 |        197 |       0 |    1 |   144 |      0 |      0 |          0 |
+|               mb_wrlvl_inst.u_ddr_phy_wrlvl                       |                      mig_ddrmig_7series_v4_2_ddr_phy_wrlvl |        368 |        367 |       0 |    1 |   255 |      0 |      0 |          0 |
+|               oclk_calib.u_ddr_phy_oclkdelay_cal                  |              mig_ddrmig_7series_v4_2_ddr_phy_oclkdelay_cal |        836 |        834 |       0 |    2 |   524 |      0 |      0 |          0 |
+|                 u_ocd_data                                        |                   mig_ddrmig_7series_v4_2_ddr_phy_ocd_data |         27 |         27 |       0 |    0 |    64 |      0 |      0 |          0 |
+|                 u_ocd_lim                                         |                    mig_ddrmig_7series_v4_2_ddr_phy_ocd_lim |        205 |        205 |       0 |    0 |    98 |      0 |      0 |          0 |
+|                 u_ocd_po_cntlr                                    |               mig_ddrmig_7series_v4_2_ddr_phy_ocd_po_cntlr |        177 |        177 |       0 |    0 |    94 |      0 |      0 |          0 |
+|                 u_ocd_samp                                        |                   mig_ddrmig_7series_v4_2_ddr_phy_ocd_samp |         77 |         77 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 u_poc                                             |                            mig_ddrmig_7series_v4_2_poc_top |        257 |        255 |       0 |    2 |   162 |      0 |      0 |          0 |
+|                   u_poc_meta                                      |                           mig_ddrmig_7series_v4_2_poc_meta |         85 |         83 |       0 |    2 |    63 |      0 |      0 |          0 |
+|                   u_poc_tap_base                                  |                       mig_ddrmig_7series_v4_2_poc_tap_base |        115 |        115 |       0 |    0 |    63 |      0 |      0 |          0 |
+|               u_ddr_phy_init                                      |                       mig_ddrmig_7series_v4_2_ddr_phy_init |       1704 |       1699 |       0 |    5 |   390 |      0 |      0 |          0 |
+|               u_ddr_phy_wrcal                                     |                      mig_ddrmig_7series_v4_2_ddr_phy_wrcal |        182 |        177 |       0 |    5 |   305 |      0 |      0 |          0 |
+|               u_ddr_prbs_gen                                      |                       mig_ddrmig_7series_v4_2_ddr_prbs_gen |        140 |        140 |       0 |    0 |    33 |      0 |      0 |          0 |
+|             u_ddr_mc_phy_wrapper                                  |                 mig_ddrmig_7series_v4_2_ddr_mc_phy_wrapper |       1484 |       1045 |     436 |    3 |   673 |      0 |      0 |          0 |
+|               (u_ddr_mc_phy_wrapper)                              |                 mig_ddrmig_7series_v4_2_ddr_mc_phy_wrapper |         57 |         57 |       0 |    0 |    55 |      0 |      0 |          0 |
+|               u_ddr_mc_phy                                        |                         mig_ddrmig_7series_v4_2_ddr_mc_phy |       1411 |        972 |     436 |    3 |   592 |      0 |      0 |          0 |
+|                 ddr_phy_4lanes_1.u_ddr_phy_4lanes                 |     mig_ddrmig_7series_v4_2_ddr_phy_4lanes__parameterized0 |        168 |         99 |      68 |    1 |    91 |      0 |      0 |          0 |
+|                   ddr_byte_lane_C.ddr_byte_lane_C                 |      mig_ddrmig_7series_v4_2_ddr_byte_lane__parameterized5 |         50 |         22 |      28 |    0 |    19 |      0 |      0 |          0 |
+|                     of_pre_fifo_gen.u_ddr_of_pre_fifo             |  mig_ddrmig_7series_v4_2_ddr_of_pre_fifo__parameterized1_9 |         50 |         22 |      28 |    0 |    19 |      0 |      0 |          0 |
+|                 ddr_phy_4lanes_0.u_ddr_phy_4lanes                 |                     mig_ddrmig_7series_v4_2_ddr_phy_4lanes |       1243 |        873 |     368 |    2 |   485 |      0 |      0 |          0 |
+|                   ddr_byte_lane_D.ddr_byte_lane_D                 |      mig_ddrmig_7series_v4_2_ddr_byte_lane__parameterized2 |        242 |        150 |      92 |    0 |   116 |      0 |      0 |          0 |
+|                     (ddr_byte_lane_D.ddr_byte_lane_D)             |      mig_ddrmig_7series_v4_2_ddr_byte_lane__parameterized2 |          1 |          1 |       0 |    0 |    69 |      0 |      0 |          0 |
+|                     dq_gen_40.if_post_fifo_gen.u_ddr_if_post_fifo |                   mig_ddrmig_7series_v4_2_ddr_if_post_fifo |        164 |        120 |      44 |    0 |    14 |      0 |      0 |          0 |
+|                     of_pre_fifo_gen.u_ddr_of_pre_fifo             | mig_ddrmig_7series_v4_2_ddr_of_pre_fifo__parameterized1_12 |         76 |         28 |      48 |    0 |    24 |      0 |      0 |          0 |
+|                   ddr_byte_lane_A.ddr_byte_lane_A                 |                      mig_ddrmig_7series_v4_2_ddr_byte_lane |        494 |        401 |      92 |    1 |   117 |      0 |      0 |          0 |
+|                     (ddr_byte_lane_A.ddr_byte_lane_A)             |                      mig_ddrmig_7series_v4_2_ddr_byte_lane |          0 |          0 |       0 |    0 |    69 |      0 |      0 |          0 |
+|                     dq_gen_40.if_post_fifo_gen.u_ddr_if_post_fifo |                mig_ddrmig_7series_v4_2_ddr_if_post_fifo_19 |        416 |        372 |      44 |    0 |    14 |      0 |      0 |          0 |
+|                     of_pre_fifo_gen.u_ddr_of_pre_fifo             | mig_ddrmig_7series_v4_2_ddr_of_pre_fifo__parameterized1_20 |         76 |         28 |      48 |    0 |    24 |      0 |      0 |          0 |
+|                   ddr_byte_lane_B.ddr_byte_lane_B                 |      mig_ddrmig_7series_v4_2_ddr_byte_lane__parameterized0 |        252 |        160 |      92 |    0 |   116 |      0 |      0 |          0 |
+|                     (ddr_byte_lane_B.ddr_byte_lane_B)             |      mig_ddrmig_7series_v4_2_ddr_byte_lane__parameterized0 |         15 |         15 |       0 |    0 |    69 |      0 |      0 |          0 |
+|                     dq_gen_40.if_post_fifo_gen.u_ddr_if_post_fifo |                mig_ddrmig_7series_v4_2_ddr_if_post_fifo_17 |        160 |        116 |      44 |    0 |    14 |      0 |      0 |          0 |
+|                     of_pre_fifo_gen.u_ddr_of_pre_fifo             | mig_ddrmig_7series_v4_2_ddr_of_pre_fifo__parameterized1_18 |         76 |         28 |      48 |    0 |    24 |      0 |      0 |          0 |
+|                   ddr_byte_lane_C.ddr_byte_lane_C                 |      mig_ddrmig_7series_v4_2_ddr_byte_lane__parameterized1 |        237 |        145 |      92 |    0 |   116 |      0 |      0 |          0 |
+|                     (ddr_byte_lane_C.ddr_byte_lane_C)             |      mig_ddrmig_7series_v4_2_ddr_byte_lane__parameterized1 |          0 |          0 |       0 |    0 |    69 |      0 |      0 |          0 |
+|                     dq_gen_40.if_post_fifo_gen.u_ddr_if_post_fifo |                mig_ddrmig_7series_v4_2_ddr_if_post_fifo_14 |        160 |        116 |      44 |    0 |    14 |      0 |      0 |          0 |
+|                     of_pre_fifo_gen.u_ddr_of_pre_fifo             | mig_ddrmig_7series_v4_2_ddr_of_pre_fifo__parameterized1_15 |         76 |         28 |      48 |    0 |    24 |      0 |      0 |          0 |
+|           mc0                                                     |                                 mig_ddrmig_7series_v4_2_mc |        701 |        692 |       8 |    1 |   566 |      0 |      0 |          0 |
+|             (mc0)                                                 |                                 mig_ddrmig_7series_v4_2_mc |         36 |         36 |       0 |    0 |    85 |      0 |      0 |          0 |
+|             bank_mach0                                            |                          mig_ddrmig_7series_v4_2_bank_mach |        560 |        560 |       0 |    0 |   380 |      0 |      0 |          0 |
+|               arb_mux0                                            |                            mig_ddrmig_7series_v4_2_arb_mux |        206 |        206 |       0 |    0 |    36 |      0 |      0 |          0 |
+|                 arb_row_col0                                      |                        mig_ddrmig_7series_v4_2_arb_row_col |        205 |        205 |       0 |    0 |    32 |      0 |      0 |          0 |
+|                   row_arb0                                        |  mig_ddrmig_7series_v4_2_round_robin_arb__parameterized1_4 |         63 |         63 |       0 |    0 |     8 |      0 |      0 |          0 |
+|                   col_arb0                                        |    mig_ddrmig_7series_v4_2_round_robin_arb__parameterized1 |         87 |         87 |       0 |    0 |     8 |      0 |      0 |          0 |
+|                   pre_4_1_1T_arb.pre_arb0                         |  mig_ddrmig_7series_v4_2_round_robin_arb__parameterized1_3 |         50 |         50 |       0 |    0 |     8 |      0 |      0 |          0 |
+|               bank_cntrl[0].bank0                                 |                         mig_ddrmig_7series_v4_2_bank_cntrl |         90 |         90 |       0 |    0 |    80 |      0 |      0 |          0 |
+|                 bank_queue0                                       |                         mig_ddrmig_7series_v4_2_bank_queue |         55 |         55 |       0 |    0 |    18 |      0 |      0 |          0 |
+|               bank_cntrl[1].bank0                                 |         mig_ddrmig_7series_v4_2_bank_cntrl__parameterized0 |         78 |         78 |       0 |    0 |    80 |      0 |      0 |          0 |
+|               bank_cntrl[2].bank0                                 |         mig_ddrmig_7series_v4_2_bank_cntrl__parameterized1 |         79 |         79 |       0 |    0 |    83 |      0 |      0 |          0 |
+|               bank_cntrl[3].bank0                                 |         mig_ddrmig_7series_v4_2_bank_cntrl__parameterized2 |         80 |         80 |       0 |    0 |    80 |      0 |      0 |          0 |
+|             rank_mach0                                            |                          mig_ddrmig_7series_v4_2_rank_mach |         80 |         79 |       0 |    1 |    75 |      0 |      0 |          0 |
+|               rank_common0                                        |                        mig_ddrmig_7series_v4_2_rank_common |         66 |         66 |       0 |    0 |    59 |      0 |      0 |          0 |
+|                 (rank_common0)                                    |                        mig_ddrmig_7series_v4_2_rank_common |         56 |         56 |       0 |    0 |    53 |      0 |      0 |          0 |
+|   u_perf                                                          |                                             FPGA_PERF_BIST |      40071 |      36490 |       8 | 3573 | 49136 |    201 |      9 |        125 |
+|     (u_perf)                                                      |                                             FPGA_PERF_BIST |        107 |        107 |       0 |    0 |   766 |      0 |      0 |          0 |
+|     u_frame                                                       |                                            FPGA_FRAME_CORE |      39864 |      36283 |       8 | 3573 | 48309 |    201 |      9 |        125 |
+|       (u_frame)                                                   |                                            FPGA_FRAME_CORE |        316 |        316 |       0 |    0 |   188 |      0 |      0 |          0 |
+|       u_demosaic                                                  |                                   FPGA_DEMOSAIC_PIXEL_CORE |      39548 |      35967 |       8 | 3573 | 48121 |    201 |      9 |        125 |
+|         u_core                                                    |                                               DEMOSAIC_TOP |      39548 |      35967 |       8 | 3573 | 48121 |    201 |      9 |        125 |
+|           (u_core)                                                |                                               DEMOSAIC_TOP |        110 |         94 |       8 |    8 |  1350 |      0 |      0 |          1 |
+|           u_comb                                                  |                                                    RI_COMB |       4831 |       4447 |       0 |  384 |  5561 |      0 |      0 |         24 |
+|             (u_comb)                                              |                                                    RI_COMB |        895 |        870 |       0 |   25 |  1341 |      0 |      0 |         24 |
+|             g_rc[0].u_r                                           |                                     RI_DIV__parameterized3 |        575 |        553 |       0 |   22 |   658 |      0 |      0 |          0 |
+|             g_rc[1].u_r                                           |                                  RI_DIV__parameterized3_61 |        575 |        553 |       0 |   22 |   658 |      0 |      0 |          0 |
+|             g_rc[2].u_r                                           |                                  RI_DIV__parameterized3_62 |        575 |        553 |       0 |   22 |   658 |      0 |      0 |          0 |
+|             g_rc[3].u_r                                           |                                  RI_DIV__parameterized3_63 |        575 |        553 |       0 |   22 |   658 |      0 |      0 |          0 |
+|             u_dd                                                  |                                     RI_DIV__parameterized4 |       1220 |       1161 |       0 |   59 |  1443 |      0 |      0 |          0 |
+|             u_sd11                                                |                                   RI_PIPE__parameterized21 |         66 |         24 |       0 |   42 |     0 |      0 |      0 |          0 |
+|             u_sd8                                                 |                                   RI_PIPE__parameterized20 |        295 |        179 |       0 |  116 |   118 |      0 |      0 |          0 |
+|             u_t                                                   |                                   RI_TPIPE__parameterized6 |         55 |          1 |       0 |   54 |    27 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                   RI_PIPE__parameterized22 |         54 |          0 |       0 |   54 |    27 |      0 |      0 |          0 |
+|           u_h                                                     |                                    RI_GDIR__parameterized0 |       9451 |       8358 |       0 | 1093 | 10324 |     13 |      1 |         30 |
+|             (u_h)                                                 |                                    RI_GDIR__parameterized0 |       2745 |       2547 |       0 |  198 |  3968 |      0 |      0 |         22 |
+|             u_ac                                                  |                                                 RI_PIPE_27 |         93 |         42 |       0 |   51 |    17 |      0 |      0 |          0 |
+|             u_box                                                 |                                                 RI_BOX5_28 |        792 |        768 |       0 |   24 |   881 |      6 |      0 |          0 |
+|               (u_box)                                             |                                                 RI_BOX5_28 |        415 |        415 |       0 |    0 |   658 |      0 |      0 |          0 |
+|               u_wh                                                |                                  RI_WIN__parameterized3_58 |        264 |        264 |       0 |    0 |   162 |      0 |      0 |          0 |
+|             u_cA                                                  |                                              RI_GF_COEF_29 |       1550 |       1408 |       0 |  142 |  1887 |      0 |      0 |          3 |
+|               (u_cA)                                              |                                              RI_GF_COEF_29 |        436 |        392 |       0 |   44 |   342 |      0 |      0 |          3 |
+|               u_da                                                |                                                  RI_DIV_53 |        890 |        854 |       0 |   36 |  1108 |      0 |      0 |          0 |
+|               u_db                                                |                                  RI_DIV__parameterized0_54 |        347 |        302 |       0 |   45 |   426 |      0 |      0 |          0 |
+|             u_cB                                                  |                                              RI_GF_COEF_30 |       1550 |       1408 |       0 |  142 |  1887 |      0 |      0 |          3 |
+|               (u_cB)                                              |                                              RI_GF_COEF_30 |        436 |        392 |       0 |   44 |   342 |      0 |      0 |          3 |
+|               u_da                                                |                                                  RI_DIV_49 |        890 |        854 |       0 |   36 |  1108 |      0 |      0 |          0 |
+|               u_db                                                |                                  RI_DIV__parameterized0_50 |        347 |        302 |       0 |   45 |   426 |      0 |      0 |          0 |
+|             u_qA                                                  |                                                 RI_GF_Q_31 |        586 |        475 |       0 |  111 |   637 |      0 |      0 |          1 |
+|               (u_qA)                                              |                                                 RI_GF_Q_31 |         71 |         67 |       0 |    4 |   141 |      0 |      0 |          1 |
+|               u_d                                                 |                                  RI_DIV__parameterized1_46 |        469 |        396 |       0 |   73 |   466 |      0 |      0 |          0 |
+|             u_qB                                                  |                                 RI_GF_Q__parameterized0_32 |        544 |        454 |       0 |   90 |   500 |      0 |      0 |          1 |
+|               (u_qB)                                              |                                 RI_GF_Q__parameterized0_32 |         63 |         59 |       0 |    4 |   129 |      0 |      0 |          1 |
+|               u_d                                                 |                                  RI_DIV__parameterized2_44 |        451 |        395 |       0 |   56 |   341 |      0 |      0 |          0 |
+|             u_s5                                                  |                                     RI_DLY__parameterized7 |         82 |         24 |       0 |   58 |    82 |      7 |      1 |          0 |
+|               g_line.u_p                                          |                                   RI_PIPE__parameterized17 |         58 |          0 |       0 |   58 |    58 |      0 |      0 |          0 |
+|             u_tA                                                  |                                                RI_TPIPE_33 |        521 |        437 |       0 |   84 |    62 |      0 |      0 |          0 |
+|               (u_tA)                                              |                                                RI_TPIPE_33 |        418 |        415 |       0 |    3 |    35 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                 RI_PIPE__parameterized0_42 |        136 |         55 |       0 |   81 |    27 |      0 |      0 |          0 |
+|             u_tB                                                  |                                RI_TPIPE__parameterized0_34 |         95 |         41 |       0 |   54 |     4 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                 RI_PIPE__parameterized6_41 |         94 |         40 |       0 |   54 |     4 |      0 |      0 |          0 |
+|             u_tC                                                  |                                RI_TPIPE__parameterized2_35 |         73 |         46 |       0 |   27 |    27 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                 RI_PIPE__parameterized1_40 |         72 |         45 |       0 |   27 |    27 |      0 |      0 |          0 |
+|             u_tM                                                  |                                RI_TPIPE__parameterized3_37 |         96 |         69 |       0 |   27 |    15 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                RI_PIPE__parameterized10_38 |         91 |         64 |       0 |   27 |    15 |      0 |      0 |          0 |
+|             u_wa                                                  |                                     RI_WIN__parameterized5 |        234 |        234 |       0 |    0 |    35 |      0 |      0 |          0 |
+|             u_wb                                                  |                                     RI_WIN__parameterized6 |        195 |        151 |       0 |   44 |    79 |      0 |      0 |          0 |
+|             u_wc                                                  |                                     RI_WIN__parameterized7 |         20 |         20 |       0 |    0 |   102 |      0 |      0 |          0 |
+|             u_wd                                                  |                                     RI_WIN__parameterized8 |        169 |        169 |       0 |    0 |    54 |      0 |      0 |          0 |
+|           u_rb                                                    |                                                      RI_RB |      15944 |      15016 |       0 |  928 | 18691 |     85 |      4 |         40 |
+|             (u_rb)                                                |                                                      RI_RB |       6403 |       6277 |       0 |  126 |  7844 |      0 |      0 |         12 |
+|             u_c3                                                  |                                     RI_DLY__parameterized9 |         24 |         24 |       0 |    0 |    96 |      4 |      0 |          0 |
+|               g_line.u_p                                          |                                   RI_PIPE__parameterized31 |          0 |          0 |       0 |    0 |    72 |      0 |      0 |          0 |
+|             u_cB                                                  |                                 RI_GF_COEF__parameterized0 |       2906 |       2755 |       0 |  151 |  3788 |      0 |      1 |         12 |
+|               (u_cB)                                              |                                 RI_GF_COEF__parameterized0 |        402 |        402 |       0 |    0 |   627 |      0 |      1 |         12 |
+|               u_da                                                |                                  RI_DIV__parameterized5_25 |       1805 |       1747 |       0 |   58 |  2272 |      0 |      0 |          0 |
+|               u_db                                                |                                  RI_DIV__parameterized6_26 |        644 |        577 |       0 |   67 |   873 |      0 |      0 |          0 |
+|             u_cR                                                  |                              RI_GF_COEF__parameterized0_13 |       2906 |       2755 |       0 |  151 |  3788 |      0 |      1 |         12 |
+|               (u_cR)                                              |                              RI_GF_COEF__parameterized0_13 |        402 |        402 |       0 |    0 |   627 |      0 |      1 |         12 |
+|               u_da                                                |                                     RI_DIV__parameterized5 |       1805 |       1747 |       0 |   58 |  2272 |      0 |      0 |          0 |
+|               u_db                                                |                                     RI_DIV__parameterized6 |        644 |        577 |       0 |   67 |   873 |      0 |      0 |          0 |
+|             u_ctr                                                 |                                     RI_DLY__parameterized8 |        103 |         24 |       0 |   79 |    74 |     16 |      1 |          0 |
+|               g_line.u_p                                          |                                   RI_PIPE__parameterized27 |         79 |          0 |       0 |   79 |    50 |      0 |      0 |          0 |
+|             u_lbs                                                 |                                                     RI_LBS |         24 |         24 |       0 |    0 |   164 |      8 |      0 |          0 |
+|             u_qB                                                  |                                    RI_GF_Q__parameterized2 |        865 |        768 |       0 |   97 |  1215 |      0 |      0 |          2 |
+|               (u_qB)                                              |                                    RI_GF_Q__parameterized2 |         67 |         67 |       0 |    0 |   189 |      0 |      0 |          0 |
+|               u_d                                                 |                                     RI_DIV__parameterized8 |        758 |        701 |       0 |   57 |   993 |      0 |      0 |          0 |
+|             u_qR                                                  |                                    RI_GF_Q__parameterized1 |        891 |        766 |       0 |  125 |   988 |      0 |      0 |          2 |
+|               (u_qR)                                              |                                    RI_GF_Q__parameterized1 |         69 |         69 |       0 |    0 |   180 |      0 |      0 |          0 |
+|               u_d                                                 |                                     RI_DIV__parameterized7 |        789 |        697 |       0 |   92 |   775 |      0 |      0 |          0 |
+|             u_t0                                                  |                                RI_TPIPE__parameterized1_15 |        422 |        422 |       0 |    0 |    31 |      0 |      0 |          0 |
+|               (u_t0)                                              |                                RI_TPIPE__parameterized1_15 |         99 |         99 |       0 |    0 |     4 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                 RI_PIPE__parameterized7_22 |        325 |        325 |       0 |    0 |    27 |      0 |      0 |          0 |
+|             u_t3                                                  |                                RI_TPIPE__parameterized2_16 |         50 |         48 |       0 |    2 |    77 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                 RI_PIPE__parameterized1_21 |         15 |         13 |       0 |    2 |    77 |      0 |      0 |          0 |
+|             u_t6                                                  |                                   RI_TPIPE__parameterized7 |         75 |         48 |       0 |   27 |    53 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                   RI_PIPE__parameterized23 |         40 |         13 |       0 |   27 |    53 |      0 |      0 |          0 |
+|             u_tc                                                  |                                   RI_TPIPE__parameterized8 |        760 |        705 |       0 |   55 |    29 |      0 |      0 |          0 |
+|               (u_tc)                                              |                                   RI_TPIPE__parameterized8 |        549 |        548 |       0 |    1 |    14 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                   RI_PIPE__parameterized26 |        211 |        157 |       0 |   54 |    15 |      0 |      0 |          0 |
+|             u_tq                                                  |                                   RI_TPIPE__parameterized9 |         91 |         37 |       0 |   54 |    29 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                   RI_PIPE__parameterized30 |         90 |         36 |       0 |   54 |    29 |      0 |      0 |          0 |
+|             u_w3                                                  |                                    RI_WIN__parameterized12 |         93 |         93 |       0 |    0 |   153 |      4 |      0 |          0 |
+|               (u_w3)                                              |                                    RI_WIN__parameterized12 |         69 |         69 |       0 |    0 |   129 |      0 |      0 |          0 |
+|             u_wh                                                  |                                    RI_WIN__parameterized10 |        143 |        140 |       0 |    3 |   135 |      0 |      0 |          0 |
+|             u_wh2                                                 |                                    RI_WIN__parameterized11 |        165 |        161 |       0 |    4 |   139 |      0 |      0 |          0 |
+|           u_v                                                     |                                                    RI_GDIR |       9397 |       8392 |       0 | 1005 | 12082 |     96 |      4 |         30 |
+|             (u_v)                                                 |                                                    RI_GDIR |       2463 |       2264 |       0 |  199 |  3979 |      0 |      0 |         22 |
+|             u_box                                                 |                                                    RI_BOX5 |        793 |        739 |       0 |   54 |   940 |      6 |      0 |          0 |
+|               (u_box)                                             |                                                    RI_BOX5 |        240 |        240 |       0 |    0 |   657 |      0 |      0 |          0 |
+|               u_t4                                                |                                 RI_TPIPE__parameterized3_9 |        237 |        210 |       0 |   27 |    54 |      0 |      0 |          0 |
+|                 gn.u_d                                            |                                RI_PIPE__parameterized10_12 |        237 |        210 |       0 |   27 |    54 |      0 |      0 |          0 |
+|               u_wh                                                |                                     RI_WIN__parameterized3 |        264 |        264 |       0 |    0 |   177 |      0 |      0 |          0 |
+|             u_cA                                                  |                                                 RI_GF_COEF |       1572 |       1408 |       0 |  164 |  1909 |      0 |      0 |          3 |
+|               (u_cA)                                              |                                                 RI_GF_COEF |        436 |        392 |       0 |   44 |   342 |      0 |      0 |          3 |
+|               u_da                                                |                                                   RI_DIV_7 |        890 |        854 |       0 |   36 |  1108 |      0 |      0 |          0 |
+|               u_db                                                |                                   RI_DIV__parameterized0_8 |        369 |        302 |       0 |   67 |   448 |      0 |      0 |          0 |
+|             u_cB                                                  |                                               RI_GF_COEF_3 |       1572 |       1408 |       0 |  164 |  1909 |      0 |      0 |          3 |
+|               (u_cB)                                              |                                               RI_GF_COEF_3 |        436 |        392 |       0 |   44 |   342 |      0 |      0 |          3 |
+|               u_da                                                |                                                     RI_DIV |        890 |        854 |       0 |   36 |  1108 |      0 |      0 |          0 |
+|               u_db                                                |                                     RI_DIV__parameterized0 |        369 |        302 |       0 |   67 |   448 |      0 |      0 |          0 |
+|             u_cc                                                  |                                     RI_DLY__parameterized0 |         24 |         24 |       0 |    0 |    56 |      2 |      0 |          0 |
+|             u_qA                                                  |                                                    RI_GF_Q |        568 |        462 |       0 |  106 |   508 |      0 |      0 |          1 |
+|               (u_qA)                                              |                                                    RI_GF_Q |         71 |         67 |       0 |    4 |   137 |      0 |      0 |          1 |
+|               u_d                                                 |                                     RI_DIV__parameterized1 |        467 |        395 |       0 |   72 |   341 |      0 |      0 |          0 |
+|             u_qB                                                  |                                    RI_GF_Q__parameterized0 |        562 |        467 |       0 |   95 |   629 |      0 |      0 |          1 |
+|               (u_qB)                                              |                                    RI_GF_Q__parameterized0 |         63 |         59 |       0 |    4 |   133 |      0 |      0 |          1 |
+|               u_d                                                 |                                     RI_DIV__parameterized2 |        453 |        396 |       0 |   57 |   466 |      0 |      0 |          0 |
+|             u_tA                                                  |                                                   RI_TPIPE |         82 |          1 |       0 |   81 |    27 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                    RI_PIPE__parameterized0 |         81 |          0 |       0 |   81 |    27 |      0 |      0 |          0 |
+|             u_tB                                                  |                                   RI_TPIPE__parameterized0 |         95 |         41 |       0 |   54 |     4 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                    RI_PIPE__parameterized6 |         94 |         40 |       0 |   54 |     4 |      0 |      0 |          0 |
+|             u_tF                                                  |                                   RI_TPIPE__parameterized4 |         63 |         63 |       0 |    0 |    54 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                   RI_PIPE__parameterized11 |         63 |         63 |       0 |    0 |    54 |      0 |      0 |          0 |
+|             u_tM                                                  |                                   RI_TPIPE__parameterized3 |        433 |        406 |       0 |   27 |    16 |      0 |      0 |          0 |
+|               gn.u_d                                              |                                   RI_PIPE__parameterized10 |        427 |        400 |       0 |   27 |    16 |      0 |      0 |          0 |
+|             u_wa                                                  |                                                     RI_WIN |        338 |        338 |       0 |    0 |   155 |      5 |      1 |          0 |
+|               (u_wa)                                              |                                                     RI_WIN |        314 |        314 |       0 |    0 |   131 |      0 |      0 |          0 |
+|             u_wb                                                  |                                     RI_WIN__parameterized0 |        311 |        311 |       0 |    0 |  1123 |     53 |      1 |          0 |
+|               (u_wb)                                              |                                     RI_WIN__parameterized0 |        287 |        287 |       0 |    0 |  1083 |      0 |      0 |          0 |
+|             u_wc                                                  |                                     RI_WIN__parameterized1 |         69 |         69 |       0 |    0 |   101 |      3 |      0 |          0 |
+|               (u_wc)                                              |                                     RI_WIN__parameterized1 |         45 |         45 |       0 |    0 |    77 |      0 |      0 |          0 |
+|             u_wd                                                  |                                     RI_WIN__parameterized2 |        275 |        275 |       0 |    0 |   321 |     13 |      1 |          0 |
+|               (u_wd)                                              |                                     RI_WIN__parameterized2 |        251 |        251 |       0 |    0 |   297 |      0 |      0 |          0 |
+|             u_wf                                                  |                                     RI_WIN__parameterized4 |         58 |         58 |       0 |    0 |   206 |      7 |      0 |          0 |
+|               (u_wf)                                              |                                     RI_WIN__parameterized4 |         34 |         34 |       0 |    0 |   182 |      0 |      0 |          0 |
+|           u_vp                                                    |                                   RI_PIPE__parameterized18 |        128 |          0 |       0 |  128 |    62 |      0 |      0 |          0 |
+|     u_rx                                                          |                                               PERF_UART_RX |         69 |         69 |       0 |    0 |    36 |      0 |      0 |          0 |
+|   u_perf_jtag                                                     |                                                  PERF_JTAG |        215 |        215 |       0 |    0 |   241 |      0 |      0 |          0 |
+|     u_dr                                                          |                                               PERF_JTAG_DR |        215 |        215 |       0 |    0 |   241 |      0 |      0 |          0 |
+|   u_store                                                         |                                            DDR_FRAME_STORE |       1909 |       1909 |       0 |    0 |  2128 |     16 |      0 |          3 |
+|     (u_store)                                                     |                                            DDR_FRAME_STORE |       1294 |       1294 |       0 |    0 |  1767 |      0 |      0 |          3 |
+|     u_cw_fifo                                                     |                            axis_async_fifo__parameterized2 |         90 |         90 |       0 |    0 |    85 |      4 |      0 |          0 |
+|     u_rd_fifo                                                     |                          axis_async_fifo__parameterized2_1 |         78 |         78 |       0 |    0 |   106 |      4 |      0 |          0 |
+|     u_tx_fifo                                                     |                          axis_async_fifo__parameterized2_2 |         75 |         75 |       0 |    0 |   106 |      4 |      0 |          0 |
+|     u_wr_fifo                                                     |                            axis_async_fifo__parameterized1 |        372 |        372 |       0 |    0 |    64 |      4 |      0 |          0 |
++-------------------------------------------------------------------+------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+
+

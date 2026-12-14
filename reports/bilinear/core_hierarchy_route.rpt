@@ -1,0 +1,129 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Mon Nov  9 15:36:39 2026
+| Host         : build-host running 64-bit Debian GNU/Linux 11 (bullseye)
+| Command      : report_utilization -hierarchical -hierarchical_depth 8 -file core_hierarchy_route.rpt
+| Design       : GENESYS2_DEMOSAIC_TOP
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------------------------------------------------------+----------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|                          Instance                         |                       Module                       | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++-----------------------------------------------------------+----------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| GENESYS2_DEMOSAIC_TOP                                     |                                              (top) |      12332 |      11369 |     924 |   39 | 12497 |     18 |      3 |          4 |
+|   (GENESYS2_DEMOSAIC_TOP)                                 |                                              (top) |         13 |         13 |       0 |    0 |   199 |      0 |      0 |          1 |
+|   u_eth                                                   |                                           eth_core |       1761 |       1657 |     104 |    0 |  2450 |      1 |      3 |          0 |
+|     (u_eth)                                               |                                           eth_core |         10 |         10 |       0 |    0 |    57 |      0 |      0 |          0 |
+|     eth_axis_rx_inst                                      |                                        eth_axis_rx |         38 |         38 |       0 |    0 |    95 |      0 |      0 |          0 |
+|     eth_axis_tx_inst                                      |                                        eth_axis_tx |         50 |         50 |       0 |    0 |    81 |      0 |      0 |          0 |
+|     eth_mac_inst                                          |                              eth_mac_1g_rgmii_fifo |        375 |        375 |       0 |    0 |   456 |      1 |      1 |          0 |
+|       eth_mac_1g_rgmii_inst                               |                                   eth_mac_1g_rgmii |        215 |        215 |       0 |    0 |   212 |      0 |      0 |          0 |
+|         eth_mac_1g_inst                                   |                                         eth_mac_1g |        179 |        179 |       0 |    0 |   173 |      0 |      0 |          0 |
+|           axis_gmii_rx_inst                               |                                       axis_gmii_rx |         75 |         75 |       0 |    0 |    98 |      0 |      0 |          0 |
+|             (axis_gmii_rx_inst)                           |                                       axis_gmii_rx |         42 |         42 |       0 |    0 |    98 |      0 |      0 |          0 |
+|           axis_gmii_tx_inst                               |                                       axis_gmii_tx |        104 |        104 |       0 |    0 |    75 |      0 |      0 |          0 |
+|             (axis_gmii_tx_inst)                           |                                       axis_gmii_tx |         71 |         71 |       0 |    0 |    75 |      0 |      0 |          0 |
+|       rx_fifo                                             |            axis_async_fifo_adapter__parameterized0 |         83 |         83 |       0 |    0 |   107 |      0 |      1 |          0 |
+|         fifo_inst                                         |                    axis_async_fifo__parameterized0 |         83 |         83 |       0 |    0 |   107 |      0 |      1 |          0 |
+|       tx_fifo                                             |                            axis_async_fifo_adapter |         79 |         79 |       0 |    0 |   137 |      1 |      0 |          0 |
+|         fifo_inst                                         |                                    axis_async_fifo |         79 |         79 |       0 |    0 |   137 |      1 |      0 |          0 |
+|     udp_complete_inst                                     |                                       udp_complete |       1263 |       1159 |     104 |    0 |  1739 |      0 |      1 |          0 |
+|       udp_inst                                            |                                                udp |        466 |        418 |      48 |    0 |   366 |      0 |      1 |          0 |
+|         udp_checksum_gen_inst                             |                                   udp_checksum_gen |        273 |        225 |      48 |    0 |   149 |      0 |      1 |          0 |
+|           (udp_checksum_gen_inst)                         |                                   udp_checksum_gen |        193 |        145 |      48 |    0 |   127 |      0 |      0 |          0 |
+|           payload_fifo                                    |                                        axis_fifo_3 |         81 |         81 |       0 |    0 |    22 |      0 |      1 |          0 |
+|         udp_ip_rx_inst                                    |                                          udp_ip_rx |         92 |         92 |       0 |    0 |    82 |      0 |      0 |          0 |
+|         udp_ip_tx_inst                                    |                                          udp_ip_tx |        102 |        102 |       0 |    0 |   135 |      0 |      0 |          0 |
+|       ip_arb_mux_inst                                     |                                         ip_arb_mux |         24 |         24 |       0 |    0 |    68 |      0 |      0 |          0 |
+|         (ip_arb_mux_inst)                                 |                                         ip_arb_mux |         18 |         18 |       0 |    0 |    67 |      0 |      0 |          0 |
+|       ip_complete_inst                                    |                                        ip_complete |        773 |        717 |      56 |    0 |  1303 |      0 |      0 |          0 |
+|         ip_inst                                           |                                                 ip |        406 |        406 |       0 |    0 |   326 |      0 |      0 |          0 |
+|           (ip_inst)                                       |                                                 ip |          4 |          4 |       0 |    0 |    55 |      0 |      0 |          0 |
+|           ip_eth_rx_inst                                  |                                          ip_eth_rx |        139 |        139 |       0 |    0 |   105 |      0 |      0 |          0 |
+|           ip_eth_tx_inst                                  |                                          ip_eth_tx |        263 |        263 |       0 |    0 |   166 |      0 |      0 |          0 |
+|         arp_inst                                          |                                                arp |        335 |        279 |      56 |    0 |   894 |      0 |      0 |          0 |
+|           (arp_inst)                                      |                                                arp |         70 |         70 |       0 |    0 |   310 |      0 |      0 |          0 |
+|           arp_cache_inst                                  |                                          arp_cache |        108 |         52 |      56 |    0 |   140 |      0 |      0 |          0 |
+|           arp_eth_rx_inst                                 |                                         arp_eth_rx |         98 |         98 |       0 |    0 |   283 |      0 |      0 |          0 |
+|           arp_eth_tx_inst                                 |                                         arp_eth_tx |         59 |         59 |       0 |    0 |   161 |      0 |      0 |          0 |
+|         eth_arb_mux_inst                                  |                                        eth_arb_mux |         32 |         32 |       0 |    0 |    80 |      0 |      0 |          0 |
+|           (eth_arb_mux_inst)                              |                                        eth_arb_mux |          5 |          5 |       0 |    0 |    77 |      0 |      0 |          0 |
+|   u_mig                                                   |                                            mig_ddr |       7712 |       6872 |     820 |   20 |  5883 |      0 |      0 |          0 |
+|     u_mig_ddr_mig                                         |                                        mig_ddr_mig |       7712 |       6872 |     820 |   20 |  5883 |      0 |      0 |          0 |
+|       temp_mon_enabled.u_tempmon                          |                    mig_ddrmig_7series_v4_2_tempmon |         50 |         50 |       0 |    0 |   122 |      0 |      0 |          0 |
+|       u_ddr3_infrastructure                               |             mig_ddrmig_7series_v4_2_infrastructure |         19 |         19 |       0 |    0 |    65 |      0 |      0 |          0 |
+|       u_memc_ui_top_std                                   |            mig_ddrmig_7series_v4_2_memc_ui_top_std |       7643 |       6803 |     820 |   20 |  5681 |      0 |      0 |          0 |
+|         u_ui_top                                          |                     mig_ddrmig_7series_v4_2_ui_top |        599 |        223 |     376 |    0 |   930 |      0 |      0 |          0 |
+|           ui_cmd0                                         |                     mig_ddrmig_7series_v4_2_ui_cmd |         27 |         27 |       0 |    0 |    50 |      0 |      0 |          0 |
+|           ui_rd_data0                                     |                 mig_ddrmig_7series_v4_2_ui_rd_data |        204 |         28 |     176 |    0 |   291 |      0 |      0 |          0 |
+|           ui_wr_data0                                     |                 mig_ddrmig_7series_v4_2_ui_wr_data |        368 |        168 |     200 |    0 |   589 |      0 |      0 |          0 |
+|         mem_intfc0                                        |                  mig_ddrmig_7series_v4_2_mem_intfc |       7047 |       6583 |     444 |   20 |  4750 |      0 |      0 |          0 |
+|           ddr_phy_top0                                    |                mig_ddrmig_7series_v4_2_ddr_phy_top |       6386 |       5931 |     436 |   19 |  4213 |      0 |      0 |          0 |
+|             u_ddr_calib_top                               |              mig_ddrmig_7series_v4_2_ddr_calib_top |       5081 |       5065 |       0 |   16 |  3558 |      0 |      0 |          0 |
+|               (u_ddr_calib_top)                           |              mig_ddrmig_7series_v4_2_ddr_calib_top |         50 |         49 |       0 |    1 |    40 |      0 |      0 |          0 |
+|               ddr_phy_prbs_rdlvl_gen.u_ddr_phy_prbs_rdlvl |         mig_ddrmig_7series_v4_2_ddr_phy_prbs_rdlvl |        974 |        974 |       0 |    0 |   717 |      0 |      0 |          0 |
+|               ddr_phy_rdlvl_gen.u_ddr_phy_rdlvl           |              mig_ddrmig_7series_v4_2_ddr_phy_rdlvl |        593 |        593 |       0 |    0 |   907 |      0 |      0 |          0 |
+|               ddr_phy_tempmon_0                           |            mig_ddrmig_7series_v4_2_ddr_phy_tempmon |        260 |        260 |       0 |    0 |   229 |      0 |      0 |          0 |
+|               dqsfind_calib_right.u_ddr_phy_dqs_found_cal |      mig_ddrmig_7series_v4_2_ddr_phy_dqs_found_cal |        190 |        189 |       0 |    1 |   132 |      0 |      0 |          0 |
+|               mb_wrlvl_inst.u_ddr_phy_wrlvl               |              mig_ddrmig_7series_v4_2_ddr_phy_wrlvl |        362 |        361 |       0 |    1 |   255 |      0 |      0 |          0 |
+|               oclk_calib.u_ddr_phy_oclkdelay_cal          |      mig_ddrmig_7series_v4_2_ddr_phy_oclkdelay_cal |        803 |        801 |       0 |    2 |   524 |      0 |      0 |          0 |
+|                 u_ocd_data                                |           mig_ddrmig_7series_v4_2_ddr_phy_ocd_data |         27 |         27 |       0 |    0 |    64 |      0 |      0 |          0 |
+|                 u_ocd_lim                                 |            mig_ddrmig_7series_v4_2_ddr_phy_ocd_lim |        201 |        201 |       0 |    0 |    98 |      0 |      0 |          0 |
+|                 u_ocd_po_cntlr                            |       mig_ddrmig_7series_v4_2_ddr_phy_ocd_po_cntlr |        166 |        166 |       0 |    0 |    94 |      0 |      0 |          0 |
+|                 u_ocd_samp                                |           mig_ddrmig_7series_v4_2_ddr_phy_ocd_samp |         76 |         76 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 u_poc                                     |                    mig_ddrmig_7series_v4_2_poc_top |        250 |        248 |       0 |    2 |   162 |      0 |      0 |          0 |
+|               u_ddr_phy_init                              |               mig_ddrmig_7series_v4_2_ddr_phy_init |       1505 |       1500 |       0 |    5 |   390 |      0 |      0 |          0 |
+|               u_ddr_phy_wrcal                             |              mig_ddrmig_7series_v4_2_ddr_phy_wrcal |        182 |        177 |       0 |    5 |   305 |      0 |      0 |          0 |
+|               u_ddr_prbs_gen                              |               mig_ddrmig_7series_v4_2_ddr_prbs_gen |        140 |        140 |       0 |    0 |    33 |      0 |      0 |          0 |
+|             u_ddr_mc_phy_wrapper                          |         mig_ddrmig_7series_v4_2_ddr_mc_phy_wrapper |       1311 |        872 |     436 |    3 |   655 |      0 |      0 |          0 |
+|               (u_ddr_mc_phy_wrapper)                      |         mig_ddrmig_7series_v4_2_ddr_mc_phy_wrapper |         50 |         50 |       0 |    0 |    55 |      0 |      0 |          0 |
+|               u_ddr_mc_phy                                |                 mig_ddrmig_7series_v4_2_ddr_mc_phy |       1260 |        821 |     436 |    3 |   592 |      0 |      0 |          0 |
+|                 ddr_phy_4lanes_0.u_ddr_phy_4lanes         |             mig_ddrmig_7series_v4_2_ddr_phy_4lanes |       1100 |        730 |     368 |    2 |   485 |      0 |      0 |          0 |
+|           mc0                                             |                         mig_ddrmig_7series_v4_2_mc |        665 |        656 |       8 |    1 |   537 |      0 |      0 |          0 |
+|             (mc0)                                         |                         mig_ddrmig_7series_v4_2_mc |         31 |         31 |       0 |    0 |    85 |      0 |      0 |          0 |
+|             bank_mach0                                    |                  mig_ddrmig_7series_v4_2_bank_mach |        536 |        536 |       0 |    0 |   356 |      0 |      0 |          0 |
+|               arb_mux0                                    |                    mig_ddrmig_7series_v4_2_arb_mux |        191 |        191 |       0 |    0 |    36 |      0 |      0 |          0 |
+|                 arb_row_col0                              |                mig_ddrmig_7series_v4_2_arb_row_col |        190 |        190 |       0 |    0 |    32 |      0 |      0 |          0 |
+|               bank_cntrl[0].bank0                         |                 mig_ddrmig_7series_v4_2_bank_cntrl |         88 |         88 |       0 |    0 |    74 |      0 |      0 |          0 |
+|                 bank_queue0                               |                 mig_ddrmig_7series_v4_2_bank_queue |         54 |         54 |       0 |    0 |    18 |      0 |      0 |          0 |
+|               bank_cntrl[1].bank0                         | mig_ddrmig_7series_v4_2_bank_cntrl__parameterized0 |         78 |         78 |       0 |    0 |    74 |      0 |      0 |          0 |
+|               bank_cntrl[2].bank0                         | mig_ddrmig_7series_v4_2_bank_cntrl__parameterized1 |         78 |         78 |       0 |    0 |    77 |      0 |      0 |          0 |
+|               bank_cntrl[3].bank0                         | mig_ddrmig_7series_v4_2_bank_cntrl__parameterized2 |         80 |         80 |       0 |    0 |    74 |      0 |      0 |          0 |
+|             rank_mach0                                    |                  mig_ddrmig_7series_v4_2_rank_mach |         77 |         76 |       0 |    1 |    70 |      0 |      0 |          0 |
+|               rank_common0                                |                mig_ddrmig_7series_v4_2_rank_common |         64 |         64 |       0 |    0 |    54 |      0 |      0 |          0 |
+|                 (rank_common0)                            |                mig_ddrmig_7series_v4_2_rank_common |         54 |         54 |       0 |    0 |    48 |      0 |      0 |          0 |
+|   u_perf                                                  |                                     FPGA_PERF_BIST |        892 |        873 |       0 |   19 |  1568 |      1 |      0 |          0 |
+|     (u_perf)                                              |                                     FPGA_PERF_BIST |        149 |        149 |       0 |    0 |   766 |      0 |      0 |          0 |
+|     u_frame                                               |                                    FPGA_FRAME_CORE |        634 |        615 |       0 |   19 |   741 |      1 |      0 |          0 |
+|       (u_frame)                                           |                                    FPGA_FRAME_CORE |        253 |        253 |       0 |    0 |   196 |      0 |      0 |          0 |
+|       u_demosaic                                          |                           FPGA_DEMOSAIC_PIXEL_CORE |        381 |        362 |       0 |   19 |   545 |      1 |      0 |          0 |
+|         u_core                                            |                                       DEMOSAIC_TOP |        381 |        362 |       0 |   19 |   545 |      1 |      0 |          0 |
+|           (u_core)                                        |                                       DEMOSAIC_TOP |         94 |         88 |       0 |    6 |    81 |      0 |      0 |          0 |
+|           u_beat                                          |                                          BEAT_CTRL |        138 |        138 |       0 |    0 |   110 |      0 |      0 |          0 |
+|           u_win                                           |                                          WIN_STAGE |        113 |        112 |       0 |    1 |   315 |      1 |      0 |          0 |
+|             (u_win)                                       |                                          WIN_STAGE |        113 |        112 |       0 |    1 |   315 |      0 |      0 |          0 |
+|     u_rx                                                  |                                       PERF_UART_RX |         82 |         82 |       0 |    0 |    36 |      0 |      0 |          0 |
+|   u_perf_jtag                                             |                                          PERF_JTAG |        214 |        214 |       0 |    0 |   241 |      0 |      0 |          0 |
+|     u_dr                                                  |                                       PERF_JTAG_DR |        214 |        214 |       0 |    0 |   241 |      0 |      0 |          0 |
+|   u_store                                                 |                                    DDR_FRAME_STORE |       1735 |       1735 |       0 |    0 |  2148 |     16 |      0 |          3 |
+|     (u_store)                                             |                                    DDR_FRAME_STORE |       1331 |       1331 |       0 |    0 |  1790 |      0 |      0 |          3 |
+|     u_cw_fifo                                             |                    axis_async_fifo__parameterized2 |         88 |         88 |       0 |    0 |    85 |      4 |      0 |          0 |
+|     u_rd_fifo                                             |                  axis_async_fifo__parameterized2_1 |         75 |         75 |       0 |    0 |   106 |      4 |      0 |          0 |
+|     u_tx_fifo                                             |                  axis_async_fifo__parameterized2_2 |         74 |         74 |       0 |    0 |   106 |      4 |      0 |          0 |
+|     u_wr_fifo                                             |                    axis_async_fifo__parameterized1 |        174 |        174 |       0 |    0 |    61 |      4 |      0 |          0 |
++-----------------------------------------------------------+----------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

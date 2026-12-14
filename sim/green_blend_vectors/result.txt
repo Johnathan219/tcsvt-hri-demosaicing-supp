@@ -1,0 +1,2 @@
+Green Blend, final design (44-bit denominator): 60000 vectors, 0 mismatches against exp.txt
+Same vectors on the earlier 40-bit build: 4788 mismatches, all with W_k >= 16384
